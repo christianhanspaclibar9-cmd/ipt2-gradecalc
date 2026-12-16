@@ -13,7 +13,7 @@ NEMSU Cantilan Campus.
 | Partner A (repo owner) | Christian Hans Paclibar | @christianhanspaclibar9-cmd |
 | Partner B (collaborator) | Jay Marco Buniel | @Vonduejay |
 
-Team description: TODO
+Team description: Our project computes final grades and shows a PASSED or FAILED remark.
 
 ## Grading formula
 
