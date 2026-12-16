@@ -6,14 +6,13 @@ A small Python project that computes a student's final grade and remark
 (PASSED / FAILED). Built for IT 316 - Integrative Programming and Technologies 2,
 NEMSU Cantilan Campus.
 
-Team description: We are a two-person team building a simple grade calculator in Python.
 
 | Role | Name | GitHub |
 | --- | --- | --- |
 | Partner A (repo owner) | Christian Hans Paclibar | @christianhanspaclibar9-cmd |
 | Partner B (collaborator) | Jay Marco Buniel | @Vonduejay |
 
-Team description: A is the repo owner and reviews every pull request.
+Team description: A is the repo owner and reviews every pull request, while B is the collaborator who writes the tests and CI setup.
 
 ## Grading formula
 
