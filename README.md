@@ -13,7 +13,7 @@ Team description: We are a two-person team building a simple grade calculator in
 | Partner A (repo owner) | Christian Hans Paclibar | @christianhanspaclibar9-cmd |
 | Partner B (collaborator) | Jay Marco Buniel | @Vonduejay |
 
-Team description: Our project computes final grades and shows a PASSED or FAILED remark.
+Team description: A is the repo owner and reviews every pull request.
 
 ## Grading formula
 
