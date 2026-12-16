@@ -6,7 +6,7 @@ A small Python project that computes a student's final grade and remark
 (PASSED / FAILED). Built for IT 316 - Integrative Programming and Technologies 2,
 NEMSU Cantilan Campus.
 
-## Team
+Team description: We are a two-person team building a simple grade calculator in Python.
 
 | Role | Name | GitHub |
 | --- | --- | --- |
